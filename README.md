@@ -1,2 +1,1 @@
-# linkedin--clone
-linkedin interface
+# Frontend for LinkedIn Clone
